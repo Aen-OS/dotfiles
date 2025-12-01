@@ -1,0 +1,4 @@
+# dotfiles
+
+- kitty
+- hyprland.conf
